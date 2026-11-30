@@ -24,8 +24,8 @@ importers:
         specifier: 3.19.0
         version: 3.19.0
       '@dreamariner/dsh-ctl':
-        specifier: ^0.7.0
-        version: 0.7.0
+        specifier: ^0.7.1
+        version: 0.7.1
       '@types/node':
         specifier: ^24
         version: 24.19.4
@@ -125,8 +125,8 @@ packages:
   '@deepseek-ai/schemastery@3.19.0':
     resolution: {integrity: sha512-bDXoYQa7ghAhmdYD5VPlzKxEzJV/aKkz5l4V5h1u06z8GAPN1ROewSjvR9WiXhpa52E9fng8lpH5QdCRIQgnyQ==}
 
-  '@dreamariner/dsh-ctl@0.7.0':
-    resolution: {integrity: sha512-kSGbWltKA4qdniebYAf3wXId+scWeKMmM67dqAykg+9y9dKeyZUTQJ+osS9zbAie+AYnkeq/VkXZSQ8gvv/3Ww==}
+  '@dreamariner/dsh-ctl@0.7.1':
+    resolution: {integrity: sha512-nHhPIL2v8LhCWdY+1CzgLaOXP4r3SvMislklXo2NWIQx33qK50alCrfdNSq2ttjQeOz9NEzU5bUpg/gHTYChew==}
     engines: {node: '>=24.9'}
     hasBin: true
 
@@ -1125,7 +1125,7 @@ snapshots:
       '@deepseek-ai/cosmokit': 1.9.0
       '@standard-schema/spec': 1.1.0
 
-  '@dreamariner/dsh-ctl@0.7.0':
+  '@dreamariner/dsh-ctl@0.7.1':
     dependencies:
       execa: 10.2.1
       js-yaml: 4.3.2

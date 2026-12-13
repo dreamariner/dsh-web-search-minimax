@@ -54,28 +54,28 @@
     "access": "public"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-credentials": ">=0.2.2-rc.5 <0.3.0-0",
-    "@deepseek-ai/dsh-launch-environment": ">=0.2.2-rc.5 <0.3.0-0",
-    "@deepseek-ai/dsh-web": ">=0.2.2-rc.5 <0.3.0-0",
-    "@deepseek-ai/schemastery": ">=3.19.0 <4.0.0-0"
+    "@deepseek-ai/dsh-credentials": ">=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-launch-environment": ">=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-web": ">=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/schemastery": ">=3.20.0 <4.0.0-0"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh-credentials": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-launch-environment": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-llm": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-web": "0.2.2-rc.5",
-    "@deepseek-ai/schemastery": "3.19.0",
+    "@deepseek-ai/dsh-credentials": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-launch-environment": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-llm": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-web": "0.3.0-rc.1",
+    "@deepseek-ai/schemastery": "3.20.0",
     "@dreamariner/dsh-ctl": "^0.7.1",
     "@types/node": "^24",
-    "@types/react": "^18.2.0",
+    "@types/react": "~19.3.2",
     "js-yaml": "^4.1.0",
-    "react": "^18.2.0",
+    "react": "^19.3.1",
     "tsdown": "^0.22.2",
     "typescript": "^5.9",
     "vitest": "^5.0.3"
   },
   "engines": {
-    "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
   },
   "dsh": {
     "bundle": {
@@ -89,6 +89,6 @@
     }
   },
   "packageManager": "pnpm@11.29.0",
-  "dshVersion": "0.2.2-rc.5",
+  "dshVersion": "0.3.0-rc.1",
   "homepage": "https://github.com/dreamariner/dsh-web-search-minimax"
 }

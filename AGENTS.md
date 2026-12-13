@@ -74,7 +74,7 @@ pnpm dsh:probe      # 连实例验证本插件装载且 active，并报当前生
 - **available() 只判结构，不判密钥**：密钥有无归 `ready?()`（每模型步骤重算）。否则启动窗口内凭据未就绪时，patch 里钉死的 `searchProvider: minimax` 会让 seam 抛 `WEB_PROVIDER_CONFIGURED_UNAVAILABLE`。这条与上游 web-search-deepseek 同构。
 - **available() / ready? 不得发网络请求**：接口明写的契约，检查只走本地（ready? 的密钥判定走 resolveSecret，同样零网络）。
 - **密钥值不进配置**：配置只存变量名，值只在 `~/.dsh/.env`、启动环境或设置页托管存储。
-- **DSH 版本锚 `0.2.2-rc.5`**：peer（dsh-web / dsh-credentials / schemastery）与 engines 都锚在此。
+- **DSH 版本锚 `0.3.0-rc.1`**：peer（dsh-web / dsh-credentials / schemastery）与 engines 都锚在此；宿主按 `engines.dsh` 整包拒载，锚不跟上插件就不装载。
 - **日志字段语义固定**：`init` 行的 `envKey` = 环境层此刻能否同步读到；`credentials` = 凭据服务此刻在不在场（false 可能是本组合没有，也可能是尚未 init 完）；`available` = 结构检查结果，不含密钥。三者不可混用，混淆会把排查引向反方向。
 - **依赖决策表**：peer = 外置（宿主供给同一实例，运行期共享）；dependencies = 内联自带；devDependencies = 只许 `import type`。唯一事实源是 `package.json`（`@dreamariner/dsh-ctl/manifest-deps` 派生 tsdown 三件套），源码导入纪律由 `tests/import-guard.spec.ts` 机械执行。本插件不消费 cordis（无任何 cordis 导入），无 cordis 条目。
 - **行文不用破折号「——」**（zero 知识库行文规范，2026-11-01 起）。
